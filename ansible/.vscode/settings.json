@@ -1,0 +1,4 @@
+{
+    "ansible.ansible.path": "\"ansible.lint.path\": \"C:\\\\Users\\\\chinn\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Scripts\\\\ansible-lint.exe\"",
+    "ansible.executionEnvironment.enabled": true
+}
